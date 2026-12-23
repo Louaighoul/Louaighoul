@@ -1,187 +1,285 @@
 
-<h1 align="center">Hi, I'm Louai Ghouli 👋</h1>
+<!-- ================= HEADER ================= -->
 
-<h3 align="center">AI/ML Engineer | NLP, LLMs & Applied Machine Learning</h3>
+<div align="center">
 
-<p align="center">
-  Engineering student at École Nationale Supérieure d'Informatique (ESI), Algiers.
-  <br/>
-  Specializing in Intelligent Systems and Data Science.
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Louai%20Ghouli&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20NLP&descAlignY=60&descSize=18" width="100%"/>
 
-<p align="center">
+<a href="https://github.com/Louaighoul">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=AI%2FML+Engineering+Student;Exploring+NLP+%26+Large+Language+Models;Building+Practical+AI+Systems;Always+Learning%2C+Always+Building" />
+</a>
+
+<p>
   <a href="https://github.com/Louaighoul">
-    <img src="https://img.shields.io/badge/GitHub-Louaighoul-181717?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GitHub-Louaighoul-181717?style=flat-square&logo=github"/>
   </a>
+  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-0EA5E9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Location-Algeria-16A34A?style=flat-square"/>
 </p>
+
+</div>
 
 ---
 
+<!-- ================= ABOUT ME ================= -->
+
 ## 👨‍💻 About Me
 
-I'm an engineering student interested in building practical AI systems, from machine learning models and NLP pipelines to LLM-powered applications and semantic retrieval systems.
+```python
+class LouaiGhouli:
+    def __init__(self):
+        self.name = "Louai Ghouli"
+        self.education = "Engineering Student @ ESI Algiers"
+        self.specialization = "Intelligent Systems & Data"
 
-My work focuses on experimentation, model development, and turning research ideas into functional engineering solutions.
+        self.interests = [
+            "Machine Learning",
+            "Deep Learning",
+            "Natural Language Processing",
+            "Large Language Models",
+            "Semantic Search & RAG",
+            "Applied AI Research"
+        ]
 
-- 🎓 Fourth-year engineering student at ESI Algiers.
-- 🧠 Specialization: Intelligent Systems and Data Science (SID).
-- 🔬 Interested in applied ML research and AI engineering.
-- 🌱 Currently exploring MLOps, AWS and data engineering.
+        self.currently_learning = [
+            "MLOps",
+            "AWS & Cloud Computing",
+            "Data Engineering"
+        ]
 
-## 🛠️ Technical Stack
+    def ambition(self):
+        return "Building intelligent systems that solve real-world problems."
 
-**Languages**
+
+me = LouaiGhouli()
+```
+
+---
+
+## 🧠 Tech Stack
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,js,postgres&theme=dark" />
+
+### Machine Learning & Deep Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,sql" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-189E75?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LightGBM-2C8C43?style=for-the-badge"/>
 </p>
 
-**Machine Learning & Data Science**
+### NLP & Generative AI
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LLMs-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Sentence%20Transformers-2563EB?style=for-the-badge"/>
 </p>
 
-NumPy · Pandas · XGBoost · LightGBM · CatBoost · Keras
+### Web Development & Databases
 
-**NLP & LLMs**
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,postgres&theme=dark" />
 
-Hugging Face · Transformers · Sentence Transformers · Qwen · XLM-RoBERTa · LoRA · RAG · SBERT · E5
+### Tools & Environment
 
-**Computer Vision & Retrieval**
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker&theme=dark" />
 
-ConvNeXt · CLIP · OWL-V2 · FAISS · Open-set Recognition
-
-**Backend & Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,postgres,mongodb" />
-</p>
-
-**Tools & Infrastructure**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux" />
-</p>
-
-ELK Stack · Jupyter · AWS (currently learning)
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📝 [Review Heist](https://github.com/Louaighoul/exai-2026-review-heist)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Multilingual Sentiment Classification | EXAI 2026**
+### 🌌 Blind Sky
 
-- Combined LLM fine-tuning and transformer-based classification.
-- Qwen2.5-7B with LoRA, XLM-RoBERTa-large and TF-IDF.
-- Public macro-F1: **0.87405**.
+**Open-Set Galaxy Classification**
 
-`Python` `PyTorch` `Transformers` `LoRA` `NLP`
+- ConvNeXt-Atto
+- Mahalanobis distance
+- Density-based kNN
+- Unknown-class detection
 
-### 🌌 [Blind Sky](https://github.com/Louaighoul/blind-sky-kongo)
+**Leaderboard: 0.788**
 
-**Galaxy Classification & Open-Set Recognition | EXAI 2026**
+<a href="https://github.com/Louaighoul/blind-sky-kongo">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
 
-- Classified known galaxy morphology classes while detecting unknown classes.
-- ConvNeXt-Atto architecture.
-- Mahalanobis distance and density-based kNN.
-- Reported leaderboard score: **0.788**.
+</td>
+<td width="50%" valign="top">
 
-`Python` `PyTorch` `Computer Vision` `Open-Set Recognition`
+### 🤖 Review Heist
 
-### 🔎 [Zero-Shot Visual Search](https://github.com/Louaighoul/zero-shot-visual-search)
+**Multilingual Sentiment Analysis**
 
-**Open-Vocabulary Detection & Semantic Retrieval**
+- Qwen2.5-7B + LoRA
+- XLM-RoBERTa-large
+- TF-IDF
+- Model combination
 
-- Zero-shot object detection using OWL-V2.
-- Semantic image representations using CLIP.
-- FAISS-based vector similarity search.
-- Local-first visual search application.
+**Macro-F1: 0.87405**
 
-`Python` `OWL-V2` `CLIP` `FAISS`
+<a href="https://github.com/Louaighoul/exai-2026-review-heist">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
 
-### 🚁 [DroneRescue](https://github.com/Louaighoul/KONGO-DroneRescue)
+</td>
+</tr>
 
-**Autonomous Decision-Making | EXAI 2026**
+<tr>
+<td width="50%" valign="top">
 
-- Imitation learning and reinforcement learning.
-- PPO fine-tuning and ensemble approaches.
-- Final reported score: **34.73**.
+### 🔍 Zero-Shot Visual Search
 
-`Python` `PyTorch` `Reinforcement Learning`
+**Computer Vision & Semantic Retrieval**
 
-### 🗣️ [Arabic Punctuation Restoration](https://github.com/Louaighoul/arabic-punctuation)
+- OWL-V2 object detection
+- CLIP embeddings
+- FAISS vector search
+- Local-first application
 
-**Arabic NLP**
+<a href="https://github.com/Louaighoul/zero-shot-visual-search">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
 
-- Transformer-based punctuation restoration.
-- Experimentation with model ensembles.
-- Addressing class imbalance and evaluation challenges.
+</td>
+<td width="50%" valign="top">
 
-`Python` `NLP` `Transformers`
+### 🚁 DroneRescue
 
-### 🏠 [Ames Housing Predictor](https://github.com/Louaighoul/ames-housing-price-predictor)
+**Autonomous Decision Making**
 
-**End-to-End Machine Learning Application**
+- Imitation Learning
+- PPO fine-tuning
+- Reinforcement Learning
+- Ensemble approaches
 
-- Regression and feature engineering.
-- XGBoost and LightGBM experimentation.
-- Cross-validation and model evaluation.
-- Interactive Streamlit application.
+**Final score: 34.73**
 
-`Python` `Scikit-learn` `XGBoost` `LightGBM` `Streamlit`
+<a href="https://github.com/Louaighoul/KONGO-DroneRescue">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🗣️ Arabic Punctuation Restoration
+
+**Natural Language Processing**
+
+- Arabic NLP
+- Transformer architectures
+- Model ensembles
+- Class imbalance handling
+
+<a href="https://github.com/Louaighoul/arabic-punctuation">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 Ames Housing Predictor
+
+**End-to-End Machine Learning**
+
+- XGBoost & LightGBM
+- Feature engineering
+- Cross-validation
+- Streamlit application
+
+<a href="https://github.com/Louaighoul/ames-housing-price-predictor">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 💼 Experience
 
-**Machine Learning Research Intern**
+### Machine Learning Research Internship
 
-*In Salah Gas — Sonatrach, Equinor & Eni | August–September 2026*
+**In Salah Gas | Sonatrach – Equinor – Eni**
 
-- Mixed-type data clustering using weighted K-Prototypes.
+`August – September 2026`
+
+- Mixed-type clustering using weighted K-Prototypes.
 - Semantic representations with Sentence Transformers.
 - LSTM-based world-model simulation.
-- Evaluation of rule-based control baselines.
-- Analysis of industrial data quality and operational challenges.
+- Rule-based control baselines and industrial data analysis.
 
-**Industrial Monitoring & Cybersecurity Exposure — Sonatrach**
+### Industrial Monitoring & Cybersecurity
 
-- Log management and monitoring using ELK Stack.
+**Sonatrach – Hassi Messaoud**
+
+- ELK Stack for log management and monitoring.
 - Exposure to Nozomi Networks and SCADA/OT environments.
-
----
-
-## 🌱 Currently Exploring
-
-- AWS and cloud infrastructure
-- MLOps and ML deployment
-- Data engineering
-- Production-ready AI systems
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Louaighoul&show_icons=true&theme=github_dark&hide_border=true&count_private=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Louaighoul&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Louaighoul&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Louaighoul&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Louaighoul&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 📫 Connect With Me
+## 🌱 Currently Exploring
 
-<p>
-  <a href="https://github.com/Louaighoul">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <!-- Add your LinkedIn URL here -->
-  <!-- Add your professional email here -->
-</p>
+<div align="center">
 
-<p align="center">
-  <i>Building, experimenting, and learning at the intersection of AI and software engineering.</i>
-</p>
+<img src="https://img.shields.io/badge/AWS-Cloud%20Computing-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/MLOps-Model%20Deployment-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Engineering-10B981?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Louaighoul">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<!-- Add your LinkedIn profile URL here -->
+<!-- Add your professional email here -->
+
+<br/><br/>
+
+**"Turning data into intelligence, and ideas into working systems."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
+
+</div>
