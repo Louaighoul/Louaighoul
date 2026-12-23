@@ -1,58 +1,87 @@
-<!-- 👋 Welcome Banner -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=800&color=00E0FF&center=true&vCenter=true&width=650&lines=👋+Hi%2C+I'm+Louai+Ghouli!;💻+Engineer+Student+at+ESI+Alger;🚀+Passionate+about+ML+and+Model+Engineering" alt="Typing SVG">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Louai Ghouli. AI/ML Engineer: NLP, LLMs and applied machine learning. Engineering student at ESI Algiers.">
+</picture>
 
----
+<div align="center">
 
-### 🧠 About Me
-🎓 I’m an **Engineering student** at **École Supérieure d’Informatique (ESI), Alger**.  
-💡 I’m passionate about **Machine Learning**, **Model Engineering**, and **Software Architecture**.  
-⚙️ I love exploring new technologies, solving complex problems, and building impactful tools.  
-🌍 *Always curious. Always learning. Always improving.*
+<a href="https://www.linkedin.com/in/louai-ghouli-87b25a326/"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:ghoulilouai@gmail.com"><img src="https://img.shields.io/badge/Email-8250DF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
----
+</div>
 
-### 💻 Tech Stack
+## About me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,python,java,c,git,linux&perline=6" />
-</p>
+```python
+class Louai:
+    education = "4th-year engineering student at ESI Algiers"
+    specialty = "Intelligent Systems and Data (SID)"
+    focus     = ["NLP", "LLMs", "RAG", "Semantic Search", "Applied ML"]
+    learning  = ["AWS", "MLOps", "Data Engineering"]
+    goal      = "Build practical AI systems that solve real problems"
+```
 
----
+## Featured projects
 
-### 📊 GitHub Stats
+- [Review Heist](https://github.com/Louaighoul/exai-2026-review-heist)
+- [Blind Sky](https://github.com/Louaighoul/blind-sky-kongo)
+- [DroneRescue](https://github.com/Louaighoul/KONGO-DroneRescue)
+- [Zero-Shot Visual Search](https://github.com/Louaighoul/zero-shot-visual-search)
+- [Arabic Punctuation Restoration](https://github.com/Louaighoul/arabic-punctuation)
+- [Ames Housing Price Predictor](https://github.com/Louaighoul/ames-housing-price-predictor)
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Louaighoul&show_icons=true&theme=tokyonight&hide_border=true" height="165"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Louaighoul&layout=compact&theme=tokyonight&hide_border=true" height="165"> </p>
+## Experience
 
----
+**Machine Learning Research Intern, In Salah Gas** (Sonatrach · Equinor · Eni), August–September 2026
 
-### 🌐 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/louai-ghouli-87b25a326/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
-  </a>
-  <a href="mailto:ghoulilouai@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="45" />
-  </a>
-  <a href="https://github.com/Louaighoul" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" width="45" />
-  </a>
-</p>
+- Clustered mixed-type gas-well data with weighted K-Prototypes and Sentence Transformers representations.
+- Explored LSTM-based world models for simulating well behavior, and evaluated rule-based control baselines.
+- Investigated sensor faults, missing telemetry, rare events and changing operating conditions.
 
----
+## Tech stack
 
-### 🦾 Fun Corner
-<p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="snake animation" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" width="400" />
-</p>
+**Languages**
 
----
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"><br><sub>Python</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java"><br><sub>Java</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"><br><sub>JavaScript</sub></td>
+  </tr>
+</table>
 
-<p align="center">
-  ✨ *Keep learning. Keep building. Keep improving.* ✨
-</p>
+**AI / ML**
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch"><br><sub>PyTorch</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow"><br><sub>TensorFlow</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="40" height="40" alt="Keras"><br><sub>Keras</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="scikit-learn"><br><sub>scikit-learn</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"><br><sub>NumPy</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"><br><sub>Pandas</sub></td>
+  </tr>
+</table>
+
+**Backend, web and data**
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI"><br><sub>FastAPI</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB"><br><sub>MongoDB</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js"><br><sub>Node.js</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"><br><sub>React</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"><br><sub>Git</sub></td>
+  </tr>
+</table>
+
+**Also:** Hugging Face · XGBoost · LightGBM · CatBoost · Sentence Transformers · LoRA · RAG · SQL
+
+</div>
